@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Muhammad Haroon — My Accounts</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;font-family:'Segoe UI',system-ui,-apple-system,sans-serif}
+body{background:linear-gradient(160deg,#0a192f 0%,#0d2b45 45%,#00796b 130%);min-height:100vh;color:#fff;padding:28px 16px 48px}
+.wrap{max-width:880px;margin:0 auto}
+header{text-align:center;padding:34px 20px 26px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:26px;backdrop-filter:blur(8px);box-shadow:0 18px 44px rgba(0,0,0,.3)}
+.avatar-photo{width:104px;height:104px;border-radius:50%;object-fit:cover;border:4px solid #ffc107;box-shadow:0 10px 26px rgba(0,0,0,.4);margin-bottom:14px}
+.role{display:inline-block;margin-top:10px;background:#ffc107;color:#0a192f;font-weight:800;font-size:12.5px;letter-spacing:.6px;text-transform:uppercase;padding:5px 14px;border-radius:999px}
+.stats{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+.stat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:9px 18px;font-size:13px;color:#d8ecff}
+.stat b{color:#fff;font-size:16px}
+h1{font-size:34px;letter-spacing:.3px}
+.sub{color:#bfe3ff;margin-top:6px;font-size:15px}
+.count{display:inline-block;margin-top:14px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);padding:5px 16px;border-radius:999px;font-size:13px}
+.searchbox{position:sticky;top:14px;z-index:5;margin:22px 0 14px}
+input[type=search]{width:100%;padding:16px 20px;border-radius:16px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.96);font-size:16px;outline:none;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:20px}
+.chip{border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.1);color:#fff;padding:7px 15px;border-radius:999px;cursor:pointer;font-size:13px}
+.chip.active{background:#ffc107;color:#0a192f;border-color:#ffc107;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:14px}
+.card{display:flex;align-items:center;gap:13px;background:rgba(255,255,255,.97);color:#12263a;text-decoration:none;border-radius:18px;padding:16px;position:relative;transition:transform .15s,box-shadow .15s;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.card:hover{transform:translateY(-3px);box-shadow:0 14px 28px rgba(0,0,0,.35)}
+.avatar{width:52px;height:52px;min-width:52px;border-radius:15px;color:#fff;font-size:24px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.info{flex:1;min-width:0}
+.name{font-weight:800;font-size:16.5px}
+.user{color:#00796b;font-size:13px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.note{color:#5a6b7c;font-size:12.5px;margin-top:2px}
+.tag{position:absolute;top:10px;right:34px;font-size:10px;font-weight:700;background:#e8f4f1;color:#00796b;padding:3px 8px;border-radius:999px}
+.arrow{color:#90a4b8;font-size:17px}
+.empty{display:none;text-align:center;color:#cfe8ff;padding:36px 0;font-size:15px}
+footer{text-align:center;color:#9fc6e8;font-size:12.5px;margin-top:30px}
+@media(max-width:560px){h1{font-size:27px}.tag{display:none}}
+</style></head><body><div class="wrap">
+<header><img class="avatar-photo" src="avatar.jpg" alt="Muhammad Haroon">
+<h1>Muhammad Haroon</h1>
+<div class="sub">Mere saaray professional accounts — ek hi page par</div>
+<div class="role">Flutter Developer</div>
+<div class="stats"><div class="stat"><b id="count">20</b> accounts</div>
+<div class="stat"><b>7</b> categories</div>
+<div class="stat">Sadiqabad, Pakistan</div></div></header>
+<div class="searchbox"><input type="search" id="search" placeholder="Search karo… Codester, LinkedIn, GitHub, freelance…"></div>
+<div class="chips"><button class="chip active" data-filter="All">All</button><button class="chip" data-filter="Template Selling">Template Selling</button><button class="chip" data-filter="Freelance">Freelance</button><button class="chip" data-filter="Jobs &amp; Apply">Jobs &amp; Apply</button><button class="chip" data-filter="Code &amp; Portfolio">Code &amp; Portfolio</button><button class="chip" data-filter="Projects">Projects</button><button class="chip" data-filter="Social">Social</button><button class="chip" data-filter="Other Accounts">Other Accounts</button></div>
+<div class="grid" id="grid">
+<a class="card" href="https://www.codester.com/haroonshahid/" target="_blank" rel="noopener" data-cat="Template Selling" data-search="codester haroonshahid template selling flutter templates bechne ke liye">
+      <div class="avatar" style="background:#00a9ce">C</div>
+      <div class="info"><div class="name">Codester</div>
+      <div class="user">@haroonshahid</div>
+      <div class="note">Flutter templates bechne ke liye</div></div>
+      <span class="tag">Template Selling</span><span class="arrow">↗</span></a>
+<a class="card" href="https://haroonflutter.gumroad.com/" target="_blank" rel="noopener" data-cat="Template Selling" data-search="gumroad haroonflutter template selling apni template dukaan">
+      <div class="avatar" style="background:#ff90e8">G</div>
+      <div class="info"><div class="name">Gumroad</div>
+      <div class="user">@haroonflutter</div>
+      <div class="note">Apni template dukaan</div></div>
+      <span class="tag">Template Selling</span><span class="arrow">↗</span></a>
+<a class="card" href="https://www.freelancer.com/u/haroon48" target="_blank" rel="noopener" data-cat="Freelance" data-search="freelancer haroon48 freelance flutter bids aur client work">
+      <div class="avatar" style="background:#29b2fe">F</div>
+      <div class="info"><div class="name">Freelancer</div>
+      <div class="user">@haroon48</div>
+      <div class="note">Flutter bids aur client work</div></div>
+      <span class="tag">Freelance</span><span class="arrow">↗</span></a>
+<a class="card" href="https://contra.com/haroon_shahid_ky5d26q1" target="_blank" rel="noopener" data-cat="Freelance" data-search="contra haroon_shahid_ky5d26q1 freelance services aur projects">
+      <div class="avatar" style="background:#111111">C</div>
+      <div class="info"><div class="name">Contra</div>
+      <div class="user">@haroon_shahid_ky5d26q1</div>
+      <div class="note">Services aur projects</div></div>
+      <span class="tag">Freelance</span><span class="arrow">↗</span></a>
+<a class="card" href="https://www.guru.com/freelancers/muhammadharoon" target="_blank" rel="noopener" data-cat="Freelance" data-search="guru muhammadharoon freelance flutter developer profile">
+      <div class="avatar" style="background:#1b7f5a">G</div>
+      <div class="info"><div class="name">Guru</div>
+      <div class="user">@muhammadharoon</div>
+      <div class="note">Flutter developer profile</div></div>
+      <span class="tag">Freelance</span><span class="arrow">↗</span></a>
+<a class="card" href="https://www.fiverr.com/haroonshahid224" target="_blank" rel="noopener" data-cat="Freelance" data-search="fiverr haroonshahid224 freelance seller account">
+      <div class="avatar" style="background:#1dbf73">F</div>
+      <div class="info"><div class="name">Fiverr</div>
+      <div class="user">@haroonshahid224</div>
+      <div class="note">Seller account</div></div>
+      <span class="tag">Freelance</span><span class="arrow">↗</span></a>
+<a class="card" href="https://www.linkedin.com/in/haroon-shahid-flutter/" target="_blank" rel="noopener" data-cat="Jobs &amp; Apply" data-search="linkedin haroon-shahid-flutter jobs &amp; apply professional profile, posts aur outreach">
+      <div class="avatar" style="background:#0a66c2">L</div>
+      <div class="info"><div class="name">LinkedIn</div>
+      <div class="user">@haroon-shahid-flutter</div>
+      <div class="note">Professional profile, posts aur outreach</div></div>
+      <span class="tag">Jobs &amp; Apply</span><span class="arrow">↗</span></a>
+<a class="card" href="https://wellfound.com/u/muhammad-haroon-69" target="_blank" rel="noopener" data-cat="Jobs &amp; Apply" data-search="wellfound muhammad-haroon-69 jobs &amp; apply remote startup jobs">
+      <div class="avatar" style="background:#000000">W</div>
+      <div class="info"><div class="name">Wellfound</div>
+      <div class="user">@muhammad-haroon-69</div>
+      <div class="note">Remote startup jobs</div></div>
+      <span class="tag">Jobs &amp; Apply</span><span class="arrow">↗</span></a>
+<a class="card" href="https://internshala.com/" target="_blank" rel="noopener" data-cat="Jobs &amp; Apply" data-search="internshala muhammad haroon jobs &amp; apply internship applications">
+      <div class="avatar" style="background:#008bdc">I</div>
+      <div class="info"><div class="name">Internshala</div>
+      <div class="user">@Muhammad Haroon</div>
+      <div class="note">Internship applications</div></div>
+      <span class="tag">Jobs &amp; Apply</span><span class="arrow">↗</span></a>
+<a class="card" href="https://opentalent.in/" target="_blank" rel="noopener" data-cat="Jobs &amp; Apply" data-search="opentalent muhammad haroon jobs &amp; apply job applications">
+      <div class="avatar" style="background:#6c3df4">O</div>
+      <div class="info"><div class="name">OpenTalent</div>
+      <div class="user">@Muhammad Haroon</div>
+      <div class="note">Job applications</div></div>
+      <span class="tag">Jobs &amp; Apply</span><span class="arrow">↗</span></a>
+<a class="card" href="https://www.rozee.pk/" target="_blank" rel="noopener" data-cat="Jobs &amp; Apply" data-search="rozee.pk muhammad haroon jobs &amp; apply pakistan jobs">
+      <div class="avatar" style="background:#e31837">R</div>
+      <div class="info"><div class="name">Rozee.pk</div>
+      <div class="user">@Muhammad Haroon</div>
+      <div class="note">Pakistan jobs</div></div>
+      <span class="tag">Jobs &amp; Apply</span><span class="arrow">↗</span></a>
+<a class="card" href="https://github.com/haroon048" target="_blank" rel="noopener" data-cat="Code &amp; Portfolio" data-search="github haroon048 code &amp; portfolio saara code aur projects">
+      <div class="avatar" style="background:#24292f">G</div>
+      <div class="info"><div class="name">GitHub</div>
+      <div class="user">@haroon048</div>
+      <div class="note">Saara code aur projects</div></div>
+      <span class="tag">Code &amp; Portfolio</span><span class="arrow">↗</span></a>
+<a class="card" href="https://github.com/haroon048/haroon-portfolio" target="_blank" rel="noopener" data-cat="Code &amp; Portfolio" data-search="portfolio website haroon-portfolio code &amp; portfolio portfolio ka code (website deploy baqi)">
+      <div class="avatar" style="background:#b8860b">P</div>
+      <div class="info"><div class="name">Portfolio Website</div>
+      <div class="user">@haroon-portfolio</div>
+      <div class="note">Portfolio ka code (website deploy baqi)</div></div>
+      <span class="tag">Code &amp; Portfolio</span><span class="arrow">↗</span></a>
+<a class="card" href="https://github.com/haroon048/bookease-template" target="_blank" rel="noopener" data-cat="Projects" data-search="bookease repo haroon048/bookease-template projects private repo — booking template">
+      <div class="avatar" style="background:#5b3df0">B</div>
+      <div class="info"><div class="name">BookEase Repo</div>
+      <div class="user">@haroon048/bookease-template</div>
+      <div class="note">Private repo — booking template</div></div>
+      <span class="tag">Projects</span><span class="arrow">↗</span></a>
+<a class="card" href="https://github.com/haroon048/bachatbite" target="_blank" rel="noopener" data-cat="Projects" data-search="bachatbite repo haroon048/bachatbite projects private repo — leftover food app">
+      <div class="avatar" style="background:#0a7a3f">B</div>
+      <div class="info"><div class="name">BachatBite Repo</div>
+      <div class="user">@haroon048/bachatbite</div>
+      <div class="note">Private repo — leftover food app</div></div>
+      <span class="tag">Projects</span><span class="arrow">↗</span></a>
+<a class="card" href="https://github.com/haroon048/FieldProof" target="_blank" rel="noopener" data-cat="Projects" data-search="fieldproof repo haroon048/fieldproof projects private repo — field job app">
+      <div class="avatar" style="background:#c80f2e">F</div>
+      <div class="info"><div class="name">FieldProof Repo</div>
+      <div class="user">@haroon048/FieldProof</div>
+      <div class="note">Private repo — field job app</div></div>
+      <span class="tag">Projects</span><span class="arrow">↗</span></a>
+<a class="card" href="https://www.facebook.com/profile.php?id=61591534378876" target="_blank" rel="noopener" data-cat="Social" data-search="facebook muhammad haroon social flutter groups aur networking">
+      <div class="avatar" style="background:#1877f2">F</div>
+      <div class="info"><div class="name">Facebook</div>
+      <div class="user">@Muhammad Haroon</div>
+      <div class="note">Flutter groups aur networking</div></div>
+      <span class="tag">Social</span><span class="arrow">↗</span></a>
+<a class="card" href="https://www.youtube.com/@ForgottenTalesMysteries" target="_blank" rel="noopener" data-cat="Social" data-search="youtube @forgottentalesmysteries social forgotten tales channel">
+      <div class="avatar" style="background:#ff0000">Y</div>
+      <div class="info"><div class="name">YouTube</div>
+      <div class="user">@@ForgottenTalesMysteries</div>
+      <div class="note">Forgotten Tales channel</div></div>
+      <span class="tag">Social</span><span class="arrow">↗</span></a>
+<a class="card" href="https://cloudinary.com/" target="_blank" rel="noopener" data-cat="Other Accounts" data-search="cloudinary haroonshahid0007 other accounts app images upload ke liye">
+      <div class="avatar" style="background:#3448c5">C</div>
+      <div class="info"><div class="name">Cloudinary</div>
+      <div class="user">@haroonshahid0007</div>
+      <div class="note">App images upload ke liye</div></div>
+      <span class="tag">Other Accounts</span><span class="arrow">↗</span></a>
+<a class="card" href="https://whop.com/" target="_blank" rel="noopener" data-cat="Other Accounts" data-search="whop haroonshahid0007 other accounts clipping campaigns">
+      <div class="avatar" style="background:#111111">W</div>
+      <div class="info"><div class="name">Whop</div>
+      <div class="user">@haroonshahid0007</div>
+      <div class="note">Clipping campaigns</div></div>
+      <span class="tag">Other Accounts</span><span class="arrow">↗</span></a>
+</div>
+<div class="empty" id="empty">Koi account nahi mila — doosra naam try karo.</div>
+<footer>© 2026 Muhammad Haroon · Flutter Developer<br>Card par click karo, profile naye tab mein khul jaye gi.</footer>
+</div>
+<script>
+const cards=[...document.querySelectorAll('.card')];
+const search=document.getElementById('search'),empty=document.getElementById('empty'),count=document.getElementById('count');
+let filter='All';
+function apply(){
+  const q=search.value.trim().toLowerCase();let shown=0;
+  cards.forEach(c=>{const ok=(filter==='All'||c.dataset.cat===filter)&&(!q||c.dataset.search.includes(q));
+    c.style.display=ok?'flex':'none';if(ok)shown++;});
+  empty.style.display=shown?'none':'block';
+  count.textContent=shown;
+}
+search.addEventListener('input',apply);
+document.querySelectorAll('.chip').forEach(ch=>ch.addEventListener('click',()=>{
+  document.querySelectorAll('.chip').forEach(x=>x.classList.remove('active'));
+  ch.classList.add('active');filter=ch.dataset.filter;apply();
+}));
+apply();
+</script></body></html>
