@@ -32,8 +32,23 @@ input[type=search]{width:100%;padding:16px 20px;border-radius:16px;border:1px so
 .arrow{color:#90a4b8;font-size:17px}
 .empty{display:none;text-align:center;color:#cfe8ff;padding:36px 0;font-size:15px}
 footer{text-align:center;color:#9fc6e8;font-size:12.5px;margin-top:30px}
+.bellbar{display:flex;justify-content:flex-end;margin-bottom:12px;position:relative}
+.bell{position:relative;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);color:#fff;font-size:20px;width:52px;height:52px;border-radius:16px;cursor:pointer}
+.badge{position:absolute;top:-7px;right:-7px;background:#e31837;color:#fff;font-size:11px;font-weight:800;min-width:21px;height:21px;border-radius:999px;display:flex;align-items:center;justify-content:center;padding:0 5px}
+.panel{display:none;background:rgba(255,255,255,.98);color:#12263a;border-radius:20px;padding:18px;margin-bottom:18px;box-shadow:0 16px 36px rgba(0,0,0,.35)}
+.panel.open{display:block}
+.panel h2{font-size:17px;margin-bottom:12px}
+.notif{display:flex;gap:12px;padding:12px 4px;border-top:1px solid #e6eef5}
+.notif:first-of-type{border-top:none}
+.dot{width:10px;height:10px;min-width:10px;border-radius:50%;margin-top:6px}
+.notif b{font-size:14.5px}
+.notif p{color:#5a6b7c;font-size:13px;margin-top:2px}
+.notif time{color:#90a4b8;font-size:11.5px}
 @media(max-width:560px){h1{font-size:27px}.tag{display:none}}
 </style></head><body><div class="wrap">
+<div class="bellbar"><button class="bell" id="bell" aria-label="Notifications">🔔<span class="badge">5</span></button></div>
+<div class="panel" id="panel"><h2>🔔 Notifications — latest updates</h2><div class="notif"><span class="dot" style="background:#ffc107"></span><div><b>Codester — BookEase review mein hai</b><p>Template submit ho gaya hai, Codester ki team check kar rahi hai. Faisla aatay hi yahan update ho jaye ga.</p><time>14 Dec 2026</time></div></div><div class="notif"><span class="dot" style="background:#ff90e8"></span><div><b>Gumroad — BookEase draft tayyar hai</b><p>Product draft ban gaya hai. Bank payout lagtay hi publish ho jaye ga.</p><time>14 Dec 2026</time></div></div><div class="notif"><span class="dot" style="background:#008bdc"></span><div><b>Internshala — Meru Technosoft interview</b><p>Flutter intern assessment ki deadline aaj 14 Dec, 12:50 PM hai.</p><time>14 Dec 2026</time></div></div><div class="notif"><span class="dot" style="background:#0a66c2"></span><div><b>LinkedIn — koi naya client message nahi</b><p>Reply watch chal raha hai. Genuine client interest aatay hi yahan show hoga.</p><time>14 Dec 2026</time></div></div><div class="notif"><span class="dot" style="background:#1dbf73"></span><div><b>Freelance accounts — watch on hai</b><p>Freelancer, Contra aur Guru par client reply aaya to notification yahan aa jaye gi.</p><time>14 Dec 2026</time></div></div>
+<p style="color:#90a4b8;font-size:12px;margin-top:10px">Assistant accounts check karke ye list update karta rehta hai. Private client detail chat mein milti hai.</p></div>
 <header><img class="avatar-photo" src="avatar.jpg" alt="Muhammad Haroon">
 <h1>Muhammad Haroon</h1>
 <div class="sub">Mere saaray professional accounts — ek hi page par</div>
@@ -185,4 +200,6 @@ document.querySelectorAll('.chip').forEach(ch=>ch.addEventListener('click',()=>{
   ch.classList.add('active');filter=ch.dataset.filter;apply();
 }));
 apply();
+const bell=document.getElementById('bell'),panel=document.getElementById('panel');
+bell.addEventListener('click',()=>panel.classList.toggle('open'));
 </script></body></html>
