@@ -66,6 +66,36 @@ footer{text-align:center;color:#9fc6e8;font-size:12.5px;margin-top:30px}
 .legend i{width:10px;height:10px;border-radius:3px;display:inline-block;margin-right:5px}
 @media(max-width:560px){.bigstats{grid-template-columns:repeat(3,1fr)}.bigstat b{font-size:20px}.donut{margin:0 auto}}
 @media(max-width:560px){h1{font-size:27px}.tag{display:none}}
+
+/* ===== Premium v3 ===== */
+body{background:radial-gradient(900px 500px at 15% -5%,rgba(0,191,165,.45),transparent 60%),radial-gradient(800px 480px at 90% 0%,rgba(255,193,7,.28),transparent 55%),linear-gradient(165deg,#071426 0%,#0a2a47 48%,#065f56 115%);background-attachment:fixed}
+header{background:linear-gradient(150deg,rgba(255,255,255,.14),rgba(255,255,255,.05));border:1px solid rgba(255,215,110,.35);box-shadow:0 24px 55px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.25)}
+h1{background:linear-gradient(92deg,#ffffff 20%,#ffe29a 55%,#ffffff 85%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.avatar-photo{border:4px solid transparent;background:linear-gradient(#0a2a47,#0a2a47) padding-box,linear-gradient(140deg,#ffd76e,#00bfa5,#ffd76e) border-box;box-shadow:0 14px 34px rgba(0,0,0,.5)}
+.role{background:linear-gradient(92deg,#ffc107,#ffda6a);box-shadow:0 8px 20px rgba(255,193,7,.35)}
+.stat{background:rgba(255,255,255,.1);backdrop-filter:blur(6px)}
+.bell{background:linear-gradient(145deg,rgba(255,255,255,.2),rgba(255,255,255,.06));border:1px solid rgba(255,215,110,.45);box-shadow:0 12px 26px rgba(0,0,0,.35);animation:swing 3.2s ease-in-out infinite;transform-origin:top center}
+@keyframes swing{0%,100%{transform:rotate(0)}6%{transform:rotate(9deg)}12%{transform:rotate(-8deg)}18%{transform:rotate(5deg)}24%{transform:rotate(0)}}
+.badge{box-shadow:0 0 0 3px rgba(227,24,55,.25);animation:pulse 1.8s infinite}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.14)}}
+.mailcard{background:linear-gradient(140deg,#ffffff,#eef7ff 55%,#e6faf3);border:1px solid rgba(255,215,110,.55);box-shadow:0 24px 50px rgba(0,0,0,.4)}
+.mailcard h2{background:linear-gradient(92deg,#0a2a47,#00796b);-webkit-background-clip:text;background-clip:text;color:transparent}
+.donut{box-shadow:0 14px 30px rgba(10,42,71,.22)}
+.bigstat{box-shadow:0 8px 20px rgba(10,42,71,.08)}
+.track{box-shadow:0 8px 20px rgba(10,42,71,.07)}
+.bar i{border-radius:999px}
+input[type=search]{border:2px solid rgba(255,215,110,.0);transition:border-color .2s,box-shadow .2s}
+input[type=search]:focus{border-color:#ffc107;box-shadow:0 14px 34px rgba(0,0,0,.4),0 0 0 4px rgba(255,193,7,.22)}
+.chip{transition:all .18s;backdrop-filter:blur(5px)}
+.chip:hover{transform:translateY(-2px);background:rgba(255,255,255,.22)}
+.chip.active{background:linear-gradient(92deg,#ffc107,#ffda6a);box-shadow:0 8px 20px rgba(255,193,7,.35)}
+.card{background:linear-gradient(160deg,#ffffff,#f4f9fd);border:1px solid rgba(255,255,255,.7);overflow:hidden}
+.card::before{content:'';position:absolute;left:0;top:0;bottom:0;width:5px;background:linear-gradient(180deg,#ffc107,#00bfa5)}
+.card:hover{transform:translateY(-5px) scale(1.015);box-shadow:0 20px 38px rgba(0,0,0,.42)}
+.avatar{box-shadow:0 10px 22px rgba(10,42,71,.28),inset 0 1px 0 rgba(255,255,255,.45)}
+.tag{background:linear-gradient(92deg,#e8f4f1,#fff4d6)}
+footer{color:#b9d9f2}
+.panel{border:1px solid rgba(255,215,110,.55)}
 </style></head><body><div class="wrap">
 <div class="bellbar"><button class="bell" id="bell" aria-label="Notifications">🔔<span class="badge">5</span></button></div>
 <div class="panel" id="panel"><h2>🔔 Notifications — latest updates</h2><div class="notif"><span class="dot" style="background:#ffc107"></span><div><b>Codester — BookEase review mein hai</b><p>Template submit ho gaya hai, Codester ki team check kar rahi hai. Faisla aatay hi yahan update ho jaye ga.</p><time>14 Dec 2026</time></div></div><div class="notif"><span class="dot" style="background:#ff90e8"></span><div><b>Gumroad — BookEase draft tayyar hai</b><p>Product draft ban gaya hai. Bank payout lagtay hi publish ho jaye ga.</p><time>14 Dec 2026</time></div></div><div class="notif"><span class="dot" style="background:#008bdc"></span><div><b>Internshala — Meru Technosoft interview</b><p>Flutter intern assessment ki deadline aaj 14 Dec, 12:50 PM hai.</p><time>14 Dec 2026</time></div></div><div class="notif"><span class="dot" style="background:#0a66c2"></span><div><b>LinkedIn — koi naya client message nahi</b><p>Reply watch chal raha hai. Genuine client interest aatay hi yahan show hoga.</p><time>14 Dec 2026</time></div></div><div class="notif"><span class="dot" style="background:#1dbf73"></span><div><b>Freelance accounts — watch on hai</b><p>Freelancer, Contra aur Guru par client reply aaya to notification yahan aa jaye gi.</p><time>14 Dec 2026</time></div></div>
